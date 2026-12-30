@@ -19,6 +19,10 @@
 
 - [リスト自動生成機能 設計書](features/list-generation-automation.md)
 
+## Security
+
+- [依存関係の脆弱性対応記録（2026-12-30）](security/dependency-update-2026-12-30.md)
+
 ## Area-Specific Docs
 
 - [Backend README](../backend/README.md)

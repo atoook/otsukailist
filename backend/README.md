@@ -33,7 +33,7 @@ cp .env.example .env  # または cp ../db/.env .env
 
 ### 技術スタック
 
-- **Framework**: Spring Boot 3.5.7
+- **Framework**: Spring Boot 4.1.4
 - **Database**: PostgreSQL 16
 - **ORM**: Spring Data JPA (Hibernate)
 - **Migration**: Flyway
@@ -54,6 +54,7 @@ cp .env.example .env  # または cp ../db/.env .env
 | [📋 docs/CODING_GUIDELINES.md](./docs/CODING_GUIDELINES.md)               | コーディング規約・設計パターン |
 | [🧪 docs/TEST_CONFIGURATION.md](./docs/TEST_CONFIGURATION.md)              | テストDBと実行コマンド         |
 | [🚢 docs/DEPLOY_OPERATIONS.md](./docs/DEPLOY_OPERATIONS.md)                | Docker/Render 運用チェック     |
+| [🔒 依存関係の脆弱性対応記録](../docs/security/dependency-update-2026-12-30.md) | Frontend/Backend の更新と検証 |
 | [🧭 docs/MODEL_DTO_MAPPER_COVERAGE.md](./docs/MODEL_DTO_MAPPER_COVERAGE.md) | Model / DTO / Mapper 対応表    |
 | [🏢 企画書](../docs/product/planning.md)                                  | プロジェクト概要・要件定義     |
 | [🎨 システム設計](../docs/architecture/system-design.md)                  | システム設計・API 仕様         |
@@ -244,4 +245,4 @@ Private Project - OtsukaiList Development Team
 
 ---
 
-**最終更新: 2026-05-26**
+**最終更新: 2026-12-30**
