@@ -2,6 +2,11 @@ spring:
   application:
     name: otsukailist
 
+  # 既存の JSON 契約と Jackson 2 ベースのコードを維持する
+  http:
+    converters:
+      preferred-json-mapper: jackson2
+
   # データベース設定
   datasource:
     url: jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${POSTGRES_DB:otsukailist}?sslmode=${POSTGRES_SSL_MODE:require}${POSTGRES_PARAMS:}
