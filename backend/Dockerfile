@@ -13,7 +13,7 @@ RUN ./gradlew --no-daemon -q help
 COPY src ./src
 
 RUN ./gradlew --no-daemon clean bootJar -x test \
-    && JAR_PATH="$(ls build/libs/*.jar | grep -v -- '-plain\\.jar' | head -n 1)" \
+    && JAR_PATH="$(ls build/libs/*.jar | grep -v -- '-plain\.jar' | head -n 1)" \
     && test -n "$JAR_PATH" \
     && cp "$JAR_PATH" /workspace/app.jar
 
